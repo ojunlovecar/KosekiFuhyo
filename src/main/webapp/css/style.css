@@ -1,0 +1,11 @@
+body { font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; color: #1d2430; background: #fff; }
+h1 { font-size: 1.5rem; border-bottom: 3px double #2f5d50; padding-bottom: .5rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+label { display: block; margin-bottom: .75rem; }
+input { display: block; width: 100%; box-sizing: border-box; padding: .5rem; font: inherit; }
+button { padding: .5rem 1.5rem; font: inherit; color: #fff; background: #2f5d50; border: 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { border: 1px solid #8a9a95; padding: .4rem .6rem; text-align: left; }
+th { background: #eaf1ee; }
+a { color: #2f5d50; }
+.error { color: #a3261b; }
